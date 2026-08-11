@@ -1,0 +1,2277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>God Save The Sweet | Pastelería Boutique en Cuajimalpa</title>
+<meta name="description" content="God Save The Sweet — pastelería boutique en Cuajimalpa. Postres artesanales premium, pasteles personalizados, alfajores y experiencias dulces. Pide por WhatsApp.">
+<meta property="og:title" content="God Save The Sweet | Pastelería Boutique en Cuajimalpa">
+<meta property="og:description" content="Pastelería boutique en Cuajimalpa con postres artesanales premium, pasteles personalizados y sabores auténticos.">
+<meta property="og:image" content="images/og-image.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="quote-generator.css">
+<link rel="stylesheet" href="product-catalog.css">
+<link rel="stylesheet" href="chat-assistant.css">
+
+<style>
+
+:root{
+--primary:#5b2a86;
+--secondary:#c9b6e4;
+--lavender:#f7f3fc;
+--white:#ffffff;
+--dark:#2b2730;
+--text-muted:rgba(43,39,48,.62);
+--border-subtle:rgba(201,182,228,.45);
+--radius-card:24px;
+--radius-media:20px;
+--radius-pill:50px;
+--space-section:96px;
+--space-block:56px;
+--shadow-sm:0 8px 28px rgba(91,42,134,.08);
+--shadow:0 12px 40px rgba(91,42,134,.1);
+--shadow-premium:0 20px 52px rgba(91,42,134,.14);
+--ease-smooth:cubic-bezier(.4,0,.2,1);
+--btn-height:48px;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+@media(prefers-reduced-motion:no-preference){
+html{
+scroll-behavior:smooth;
+}
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:var(--lavender);
+color:var(--dark);
+line-height:1.7;
+overflow-x:hidden;
+-webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,h4{
+font-family:'Cormorant Garamond',serif;
+font-weight:700;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+section{
+padding:var(--space-section) 0;
+}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+min-height:var(--btn-height);
+padding:0 28px;
+border-radius:var(--radius-pill);
+text-decoration:none;
+font-weight:600;
+font-size:.92rem;
+letter-spacing:.02em;
+border:none;
+cursor:pointer;
+transition:transform .35s var(--ease-smooth),box-shadow .35s var(--ease-smooth);
+}
+
+.btn-primary{
+background:#25D366;
+color:white;
+box-shadow:0 8px 24px rgba(37,211,102,.22);
+}
+
+.btn-primary:hover{
+transform:translateY(-2px);
+box-shadow:0 12px 32px rgba(37,211,102,.3);
+}
+
+.btn-secondary{
+background:var(--primary);
+color:white;
+box-shadow:0 8px 24px rgba(91,42,134,.18);
+}
+
+.btn-secondary:hover{
+transform:translateY(-2px);
+box-shadow:0 12px 32px rgba(91,42,134,.24);
+}
+
+.btn-whatsapp{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:100%;
+min-height:44px;
+margin-top:auto;
+padding:0 22px;
+border-radius:var(--radius-pill);
+text-decoration:none;
+font-weight:600;
+font-size:.84rem;
+letter-spacing:.02em;
+background:#25D366;
+color:white;
+transition:transform .35s var(--ease-smooth),box-shadow .35s var(--ease-smooth);
+box-shadow:0 6px 20px rgba(37,211,102,.2);
+}
+
+.btn-whatsapp:hover{
+transform:translateY(-2px);
+box-shadow:0 10px 28px rgba(37,211,102,.28);
+}
+
+.btn:focus-visible,
+.btn-whatsapp:focus-visible,
+.nav-links a:focus-visible,
+.nav-catalog-link:focus-visible,
+.mobile-menu a:focus-visible,
+.footer-links a:focus-visible,
+.contact a:focus-visible,
+.nav-toggle:focus-visible,
+.logo:focus-visible,
+.whatsapp-float:focus-visible{
+outline:2px solid var(--primary);
+outline-offset:3px;
+}
+
+.btn-primary:focus-visible,
+.btn-whatsapp:focus-visible,
+.whatsapp-float:focus-visible{
+outline-color:var(--white);
+}
+
+.skip-link{
+position:absolute;
+top:-100px;
+left:50%;
+transform:translateX(-50%);
+background:var(--primary);
+color:var(--white);
+padding:12px 24px;
+border-radius:50px;
+font-weight:600;
+text-decoration:none;
+z-index:10000;
+transition:top .3s;
+}
+
+.skip-link:focus{
+top:12px;
+}
+
+.navbar{
+position:sticky;
+top:0;
+z-index:1001;
+background:rgba(255,255,255,.97);
+backdrop-filter:blur(10px);
+box-shadow:0 2px 15px rgba(91,42,134,.08);
+border-bottom:1px solid rgba(201,182,228,.3);
+}
+
+.nav-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 5%;
+}
+
+.logo{
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+font-weight:700;
+color:var(--primary);
+text-decoration:none;
+}
+
+.nav-toggle{
+display:none;
+flex-direction:column;
+justify-content:center;
+gap:6px;
+width:44px;
+height:44px;
+padding:8px;
+background:transparent;
+border:1px solid rgba(201,182,228,.5);
+border-radius:10px;
+cursor:pointer;
+}
+
+.nav-toggle span{
+display:block;
+width:100%;
+height:2px;
+background:var(--primary);
+border-radius:2px;
+transition:transform .3s, opacity .3s;
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(1){
+transform:translateY(8px) rotate(45deg);
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(2){
+opacity:0;
+}
+
+.nav-toggle[aria-expanded="true"] span:nth-child(3){
+transform:translateY(-8px) rotate(-45deg);
+}
+
+.mobile-menu{
+display:block;
+position:fixed;
+inset:0;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(180deg,var(--lavender) 0%,var(--white) 100%);
+z-index:1000;
+padding:100px 8% 40px;
+opacity:0;
+visibility:hidden;
+transition:opacity .3s, visibility .3s;
+}
+
+.mobile-menu.is-open{
+opacity:1;
+visibility:visible;
+}
+
+.mobile-menu:not(.is-open){
+pointer-events:none;
+}
+
+.mobile-menu-inner{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:28px;
+max-width:320px;
+margin:0 auto;
+}
+
+.mobile-menu a{
+font-family:'Cormorant Garamond',serif;
+font-size:1.75rem;
+font-weight:600;
+color:var(--primary);
+text-decoration:none;
+letter-spacing:.02em;
+transition:color .3s;
+}
+
+.mobile-menu a:hover{
+color:var(--dark);
+}
+
+body.menu-open{
+overflow:hidden;
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+}
+
+@media(min-width:769px) and (max-width:1100px){
+.nav-links{
+gap:14px;
+}
+
+.nav-links a,
+.nav-catalog-link{
+font-size:.88rem;
+}
+}
+
+.nav-links a{
+text-decoration:none;
+color:var(--dark);
+font-weight:500;
+transition:color .35s var(--ease-smooth);
+}
+
+.nav-links a:hover{
+color:var(--primary);
+}
+
+.nav-catalog-link,
+.mobile-catalog-link{
+background:none;
+border:none;
+padding:0;
+font:inherit;
+cursor:pointer;
+}
+
+.nav-catalog-link{
+text-decoration:none;
+color:var(--dark);
+font-weight:500;
+transition:color .35s var(--ease-smooth);
+}
+
+.nav-catalog-link:hover{
+color:var(--primary);
+}
+
+.nav-catalog-link:focus-visible,
+.mobile-catalog-link:focus-visible{
+outline:2px solid var(--primary);
+outline-offset:3px;
+}
+
+.mobile-catalog-link{
+font-family:'Cormorant Garamond',serif;
+font-size:1.75rem;
+font-weight:600;
+color:var(--primary);
+letter-spacing:.02em;
+transition:color .3s;
+}
+
+.mobile-catalog-link:hover{
+color:var(--dark);
+}
+
+.hero{
+min-height:90vh;
+width:100%;
+background:
+linear-gradient(rgba(43,39,48,.72), rgba(91,42,134,.78)),
+url("images/hero.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+padding:80px 5%;
+}
+
+.hero-content{
+max-width:850px;
+margin:auto;
+animation:fadeUp 1s ease;
+padding:0 20px;
+}
+
+.hero-label{
+font-size:.72rem;
+font-weight:600;
+letter-spacing:.28em;
+text-transform:uppercase;
+margin-bottom:20px;
+color:rgba(255,255,255,.92);
+text-shadow:0 2px 10px rgba(0,0,0,.25);
+}
+
+.hero h1{
+font-size:5rem;
+margin-bottom:20px;
+text-shadow:0 4px 24px rgba(0,0,0,.35);
+letter-spacing:.02em;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-bottom:35px;
+line-height:1.8;
+max-width:720px;
+margin-left:auto;
+margin-right:auto;
+text-shadow:0 2px 12px rgba(0,0,0,.3);
+}
+
+.hero-buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:16px;
+font-size:clamp(2rem,4vw,3rem);
+line-height:1.15;
+letter-spacing:.01em;
+color:var(--primary);
+}
+
+.section-subtitle{
+text-align:center;
+max-width:640px;
+margin:0 auto var(--space-block);
+color:var(--text-muted);
+font-size:1rem;
+line-height:1.75;
+}
+
+.card-heading{
+font-size:clamp(1.6rem,2.5vw,2.2rem);
+margin-bottom:20px;
+line-height:1.2;
+color:var(--primary);
+}
+
+.about-image{
+display:block;
+width:100%;
+height:auto;
+border-radius:var(--radius-media);
+object-fit:cover;
+box-shadow:var(--shadow);
+border:1px solid var(--border-subtle);
+}
+
+.about-card{
+background:var(--white);
+padding:36px;
+border-radius:var(--radius-card);
+box-shadow:var(--shadow);
+border:1px solid var(--border-subtle);
+}
+
+.about-card h3{
+color:var(--primary);
+}
+
+.about-card p+p{
+margin-top:1em;
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:56px;
+align-items:center;
+}
+
+.trust{
+background:var(--white);
+padding:var(--space-section) 0;
+border-top:1px solid var(--border-subtle);
+border-bottom:1px solid var(--border-subtle);
+}
+
+.trust-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:40px;
+text-align:center;
+}
+
+.trust-item{
+padding:10px 15px;
+}
+
+.trust-stat{
+display:block;
+font-family:'Cormorant Garamond',serif;
+font-size:2.5rem;
+font-weight:700;
+color:var(--primary);
+margin-bottom:10px;
+line-height:1.2;
+}
+
+.trust-stars{
+display:block;
+font-size:1.35rem;
+letter-spacing:4px;
+color:var(--primary);
+margin-bottom:10px;
+}
+
+.trust-label{
+font-size:.82rem;
+color:var(--dark);
+letter-spacing:.12em;
+text-transform:uppercase;
+font-weight:500;
+opacity:.85;
+}
+
+.trust-stat-phrase{
+font-size:1.65rem;
+line-height:1.35;
+padding:0 8px;
+}
+
+.products-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:32px;
+align-items:stretch;
+}
+
+.product-card{
+display:flex;
+flex-direction:column;
+height:100%;
+background:var(--white);
+border-radius:var(--radius-card);
+overflow:hidden;
+box-shadow:var(--shadow);
+transition:transform .45s var(--ease-smooth),box-shadow .45s var(--ease-smooth),border-color .45s var(--ease-smooth);
+border:1px solid var(--border-subtle);
+position:relative;
+}
+
+.product-card::before{
+content:'';
+position:absolute;
+top:0;
+left:0;
+right:0;
+height:3px;
+background:linear-gradient(90deg,var(--primary),var(--secondary));
+z-index:2;
+}
+
+.product-card:hover{
+transform:translateY(-6px);
+box-shadow:var(--shadow-premium);
+border-color:var(--secondary);
+}
+
+.product-image{
+position:relative;
+width:100%;
+aspect-ratio:4/3;
+overflow:hidden;
+background:var(--lavender);
+}
+
+.product-image img{
+display:block;
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center;
+transition:transform .6s var(--ease-smooth);
+}
+
+.product-card:hover .product-image img{
+transform:scale(1.04);
+}
+
+.product-badge{
+position:absolute;
+top:14px;
+left:14px;
+background:var(--primary);
+color:var(--white);
+font-size:.68rem;
+font-weight:600;
+letter-spacing:.14em;
+text-transform:uppercase;
+padding:6px 14px;
+border-radius:var(--radius-pill);
+z-index:1;
+}
+
+.product-content{
+display:flex;
+flex-direction:column;
+flex:1;
+padding:26px 26px 28px;
+background:linear-gradient(180deg,var(--white) 0%,var(--lavender) 100%);
+}
+
+.product-content h3{
+font-size:1.75rem;
+margin-bottom:8px;
+line-height:1.2;
+color:var(--primary);
+}
+
+.product-content p{
+color:var(--dark);
+font-size:.92rem;
+line-height:1.65;
+opacity:.82;
+margin-bottom:20px;
+flex:1;
+}
+
+.special-orders{
+position:relative;
+overflow:hidden;
+background-color:var(--lavender);
+background-image:url("images/special-cake-bg.jpg");
+background-position:center 8%;
+background-size:min(980px,92vw) auto;
+background-repeat:no-repeat;
+}
+
+.special-orders::before{
+content:'';
+position:absolute;
+inset:0;
+background:
+linear-gradient(180deg,rgba(247,243,252,.42) 0%,rgba(247,243,252,.52) 40%,rgba(255,255,255,.62) 100%),
+radial-gradient(ellipse 70% 55% at 50% 12%,rgba(247,243,252,.25) 0%,rgba(247,243,252,.5) 100%);
+pointer-events:none;
+z-index:0;
+}
+
+.special-orders .section-title{
+text-shadow:0 2px 24px rgba(255,255,255,.95),0 0 40px rgba(247,243,252,.8);
+}
+
+.special-orders .section-subtitle{
+text-shadow:0 1px 16px rgba(255,255,255,.9);
+}
+
+.special-orders .container{
+position:relative;
+z-index:1;
+}
+
+.special-orders .products-grid{
+gap:38px;
+}
+
+.special-orders .about-card{
+padding:36px 32px;
+border-radius:var(--radius-card);
+box-shadow:var(--shadow);
+border:1px solid var(--border-subtle);
+transition:transform .45s var(--ease-smooth),box-shadow .45s var(--ease-smooth),border-color .45s var(--ease-smooth);
+position:relative;
+overflow:hidden;
+}
+
+.special-orders .about-card::before{
+content:'';
+position:absolute;
+top:0;
+left:0;
+right:0;
+height:3px;
+background:linear-gradient(90deg,var(--primary),var(--secondary));
+}
+
+.special-orders .about-card:hover{
+transform:translateY(-6px);
+box-shadow:var(--shadow-premium);
+border-color:var(--secondary);
+}
+
+.special-orders .about-card h3{
+font-size:1.65rem;
+margin-bottom:10px;
+line-height:1.2;
+}
+
+.events{
+position:relative;
+overflow:hidden;
+background-color:var(--lavender);
+background-image:url("images/catering-bg.jpg");
+background-position:center;
+background-size:cover;
+background-repeat:no-repeat;
+}
+
+.events::before{
+content:'';
+position:absolute;
+inset:0;
+background:linear-gradient(180deg,rgba(255,255,255,.85) 0%,rgba(247,243,252,.88) 55%,rgba(243,236,251,.9) 100%);
+pointer-events:none;
+z-index:0;
+}
+
+.events .container{
+position:relative;
+z-index:1;
+}
+
+.events-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:38px;
+}
+
+.event-box{
+padding:36px 32px;
+background:var(--white);
+border-radius:var(--radius-card);
+text-align:center;
+border:1px solid var(--border-subtle);
+box-shadow:var(--shadow-sm);
+transition:transform .45s var(--ease-smooth),box-shadow .45s var(--ease-smooth),border-color .45s var(--ease-smooth);
+}
+
+.event-box:hover{
+transform:translateY(-6px);
+box-shadow:var(--shadow);
+border-color:var(--secondary);
+}
+
+.event-box h3{
+color:var(--primary);
+margin-bottom:10px;
+font-size:1.65rem;
+line-height:1.2;
+}
+
+.events-cta{
+text-align:center;
+margin-top:var(--space-block);
+}
+
+.events-cta .btn-primary{
+padding:0 36px;
+letter-spacing:.03em;
+}
+
+.location-map{
+margin-top:36px;
+border-radius:var(--radius-card);
+overflow:hidden;
+box-shadow:var(--shadow);
+border:1px solid var(--border-subtle);
+background:var(--lavender);
+}
+
+.location-map iframe{
+display:block;
+width:100%;
+height:380px;
+border:0;
+}
+
+.location-actions{
+text-align:center;
+margin-top:28px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:32px;
+}
+
+.gallery-item{
+margin:0;
+}
+
+.gallery-image{
+overflow:hidden;
+border-radius:var(--radius-media);
+box-shadow:var(--shadow-sm);
+border:1px solid var(--border-subtle);
+background:var(--lavender);
+}
+
+.gallery-image img{
+display:block;
+width:100%;
+aspect-ratio:4/3;
+object-fit:cover;
+object-position:center;
+transition:transform .6s var(--ease-smooth);
+}
+
+.gallery-item:hover .gallery-image img{
+transform:scale(1.04);
+}
+
+.gallery-caption{
+margin-top:16px;
+font-family:'Cormorant Garamond',serif;
+font-size:1.35rem;
+font-weight:600;
+color:var(--primary);
+text-align:center;
+letter-spacing:.02em;
+}
+
+@media(max-width:1024px){
+.gallery{
+grid-template-columns:repeat(2,1fr);
+gap:28px;
+}
+}
+
+@media(max-width:768px){
+.gallery{
+grid-template-columns:1fr;
+gap:24px;
+}
+}
+
+.testimonials{
+position:relative;
+overflow:hidden;
+background:linear-gradient(135deg,#f3ecfb 0%,var(--lavender) 45%,#faf7fd 100%);
+}
+
+.testimonials::before,
+.testimonials::after{
+content:'';
+position:absolute;
+border-radius:50%;
+pointer-events:none;
+z-index:0;
+}
+
+.testimonials::before{
+width:420px;
+height:420px;
+top:-130px;
+right:-110px;
+background:radial-gradient(circle,rgba(201,182,228,.38) 0%,transparent 70%);
+}
+
+.testimonials::after{
+width:380px;
+height:380px;
+bottom:-110px;
+left:-90px;
+background:radial-gradient(circle,rgba(91,42,134,.09) 0%,transparent 70%);
+}
+
+.testimonials .container{
+position:relative;
+z-index:1;
+}
+
+.google-trust{
+text-align:center;
+padding:32px 40px;
+background:rgba(255,255,255,.94);
+border-radius:var(--radius-card);
+box-shadow:var(--shadow);
+border:1px solid var(--border-subtle);
+max-width:400px;
+margin:0 auto var(--space-block);
+backdrop-filter:blur(8px);
+text-decoration:none;
+color:inherit;
+display:block;
+transition:transform .35s var(--ease-smooth),box-shadow .35s var(--ease-smooth);
+}
+
+.google-trust:hover{
+transform:translateY(-3px);
+box-shadow:var(--shadow-premium);
+}
+
+.google-trust-stars{
+color:var(--primary);
+font-size:1.1rem;
+letter-spacing:3px;
+margin-bottom:12px;
+}
+
+.google-trust-stars .star-dim{
+opacity:.28;
+}
+
+.google-trust-label{
+font-size:.78rem;
+letter-spacing:.14em;
+text-transform:uppercase;
+color:var(--text-muted);
+font-weight:500;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:32px;
+max-width:1100px;
+margin:0 auto;
+align-items:stretch;
+}
+
+.google-trust-score{
+font-family:'Cormorant Garamond',serif;
+font-size:2.6rem;
+font-weight:700;
+color:var(--primary);
+line-height:1.2;
+margin-bottom:8px;
+}
+
+.google-trust-score span{
+font-size:1.25rem;
+font-weight:600;
+opacity:.7;
+}
+
+.testimonial{
+display:flex;
+flex-direction:column;
+height:100%;
+background:rgba(255,255,255,.96);
+padding:36px 30px 32px;
+border-radius:var(--radius-card);
+box-shadow:var(--shadow);
+border:1px solid var(--border-subtle);
+text-align:center;
+transition:transform .45s var(--ease-smooth),box-shadow .45s var(--ease-smooth),border-color .45s var(--ease-smooth);
+}
+
+.testimonial:hover{
+transform:translateY(-6px);
+box-shadow:var(--shadow-premium);
+border-color:var(--secondary);
+}
+
+.testimonial-stars{
+color:var(--primary);
+font-size:1.05rem;
+letter-spacing:4px;
+margin-bottom:20px;
+}
+
+.testimonial-quote{
+flex:1;
+font-size:1.02rem;
+line-height:1.8;
+color:var(--dark);
+font-style:italic;
+margin-bottom:22px;
+}
+
+.testimonial-name{
+font-family:'Cormorant Garamond',serif;
+font-size:1.25rem;
+font-weight:600;
+color:var(--primary);
+letter-spacing:.02em;
+margin-top:auto;
+}
+
+.testimonial-name::before{
+content:'— ';
+opacity:.6;
+}
+
+.idea-section{
+background:var(--white);
+}
+
+.idea-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:28px;
+max-width:960px;
+margin:0 auto;
+}
+
+.idea-btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+min-height:var(--btn-height);
+padding:0 24px;
+border-radius:var(--radius-pill);
+background:#25D366;
+color:white;
+text-decoration:none;
+font-weight:600;
+font-size:.88rem;
+letter-spacing:.02em;
+text-align:center;
+transition:transform .35s var(--ease-smooth),box-shadow .35s var(--ease-smooth);
+box-shadow:0 8px 24px rgba(37,211,102,.22);
+line-height:1.35;
+border:none;
+cursor:pointer;
+font-family:'Montserrat',sans-serif;
+width:100%;
+}
+
+.idea-btn:hover{
+transform:translateY(-2px);
+box-shadow:0 12px 32px rgba(37,211,102,.3);
+}
+
+.idea-btn:focus-visible,
+.google-trust:focus-visible{
+outline:2px solid var(--primary);
+outline-offset:3px;
+}
+
+.instagram{
+text-align:center;
+position:relative;
+overflow:hidden;
+background:linear-gradient(135deg,var(--lavender) 0%,#f3ecfb 50%,var(--white) 100%);
+}
+
+.instagram::before,
+.instagram::after{
+content:'';
+position:absolute;
+border-radius:50%;
+pointer-events:none;
+}
+
+.instagram::before{
+width:320px;
+height:320px;
+top:-80px;
+right:-60px;
+background:radial-gradient(circle,rgba(201,182,228,.45) 0%,transparent 70%);
+}
+
+.instagram::after{
+width:280px;
+height:280px;
+bottom:-70px;
+left:-50px;
+background:radial-gradient(circle,rgba(91,42,134,.12) 0%,transparent 70%);
+}
+
+.instagram .container{
+position:relative;
+z-index:1;
+}
+
+.instagram-box{
+background:var(--white);
+padding:56px 48px;
+border-radius:var(--radius-card);
+box-shadow:var(--shadow);
+max-width:820px;
+margin:auto;
+border:1px solid var(--border-subtle);
+position:relative;
+}
+
+.instagram-box::before{
+content:'';
+position:absolute;
+top:0;
+left:0;
+right:0;
+height:3px;
+background:linear-gradient(90deg,var(--primary),var(--secondary));
+border-radius:var(--radius-card) var(--radius-card) 0 0;
+}
+
+.instagram-handle{
+font-size:clamp(1.8rem,3vw,2.3rem);
+margin-bottom:18px;
+color:var(--primary);
+line-height:1.2;
+}
+
+.instagram-text{
+margin-bottom:28px;
+max-width:520px;
+margin-left:auto;
+margin-right:auto;
+line-height:1.75;
+color:var(--dark);
+opacity:.85;
+}
+
+.cta{
+background:
+linear-gradient(rgba(91,42,134,.88),rgba(43,39,48,.92)),
+url("images/crown-cake.jpg") center/cover;
+color:white;
+text-align:center;
+}
+
+.cta h2{
+font-size:clamp(2rem,4vw,3.5rem);
+margin-bottom:16px;
+line-height:1.15;
+}
+
+.location-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:36px;
+}
+
+.location-card{
+background:var(--white);
+padding:36px;
+border-radius:var(--radius-card);
+box-shadow:var(--shadow);
+border:1px solid var(--border-subtle);
+}
+
+.location-card h3{
+color:var(--primary);
+font-size:clamp(1.5rem,2.5vw,2rem);
+margin-bottom:14px;
+line-height:1.2;
+}
+
+.cta-text{
+max-width:640px;
+margin:0 auto 32px;
+line-height:1.75;
+opacity:.92;
+}
+
+.contact .section-title{
+color:var(--white);
+}
+
+.contact{
+background:var(--dark);
+color:white;
+text-align:center;
+padding:var(--space-section) 0;
+}
+
+.contact a{
+color:white;
+text-decoration:none;
+transition:opacity .3s;
+}
+
+.contact a:hover{
+opacity:.85;
+}
+
+.footer{
+background:var(--dark);
+color:var(--secondary);
+padding:80px 0 48px;
+border-top:1px solid var(--secondary);
+}
+
+.footer-inner{
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+gap:28px;
+}
+
+.footer-brand h3{
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+color:var(--white);
+margin-bottom:8px;
+font-weight:700;
+line-height:1.2;
+}
+
+.footer-brand p{
+font-size:.92rem;
+opacity:.78;
+letter-spacing:.04em;
+}
+
+.footer-links{
+display:flex;
+gap:32px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.footer-links a{
+color:var(--white);
+text-decoration:none;
+font-size:.8rem;
+font-weight:500;
+letter-spacing:.14em;
+text-transform:uppercase;
+transition:color .35s var(--ease-smooth);
+padding:4px 0;
+}
+
+.footer-links a:hover{
+color:var(--secondary);
+}
+
+.footer-bottom{
+font-size:.8rem;
+opacity:.6;
+letter-spacing:.04em;
+padding-top:28px;
+border-top:1px solid rgba(201,182,228,.15);
+width:100%;
+max-width:560px;
+}
+
+.reveal{
+opacity:0;
+transform:translateY(20px);
+transition:opacity .7s var(--ease-smooth),transform .7s var(--ease-smooth);
+}
+
+.reveal.is-visible{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(prefers-reduced-motion:reduce){
+.reveal{
+opacity:1;
+transform:none;
+transition:none;
+}
+
+.btn:hover,
+.btn-whatsapp:hover,
+.idea-btn:hover,
+.product-card:hover,
+.testimonial:hover,
+.event-box:hover,
+.special-orders .about-card:hover,
+.google-trust:hover,
+.gallery-item:hover .gallery-image img,
+.product-card:hover .product-image img{
+transform:none;
+}
+
+.product-card:hover .product-image img,
+.gallery-item:hover .gallery-image img{
+transform:none;
+}
+}
+
+.whatsapp-float{
+position:fixed;
+right:20px;
+bottom:20px;
+width:60px;
+height:60px;
+border-radius:50%;
+background:#25D366;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+text-decoration:none;
+box-shadow:0 10px 28px rgba(37,211,102,.35);
+z-index:999;
+transition:transform .35s var(--ease-smooth),box-shadow .35s var(--ease-smooth);
+}
+
+.whatsapp-float:hover{
+transform:translateY(-2px);
+box-shadow:0 14px 36px rgba(37,211,102,.42);
+}
+
+.whatsapp-float svg{
+width:28px;
+height:28px;
+fill:currentColor;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+.hero{
+min-height:85vh;
+padding:60px 6%;
+}
+
+.hero-label{
+font-size:.62rem;
+letter-spacing:.2em;
+margin-bottom:16px;
+}
+
+.hero h1{
+font-size:2.8rem;
+}
+
+.hero p{
+font-size:1.05rem;
+margin-bottom:28px;
+}
+
+.hero-buttons{
+flex-direction:column;
+align-items:center;
+}
+
+.hero-buttons .btn{
+width:100%;
+max-width:280px;
+text-align:center;
+}
+
+.about-grid,
+.location-grid{
+grid-template-columns:1fr;
+}
+
+.nav-links{
+display:none;
+}
+
+.nav-toggle{
+display:flex;
+}
+
+.mobile-menu{
+display:block;
+}
+
+.section-title{
+font-size:2.4rem;
+}
+
+.cta h2{
+font-size:2.5rem;
+}
+
+.trust-grid{
+grid-template-columns:repeat(2,1fr);
+gap:32px;
+}
+
+.trust-stat{
+font-size:2rem;
+}
+
+.trust-stat-phrase{
+font-size:1.45rem;
+}
+
+.location-map iframe{
+height:300px;
+}
+
+.instagram-box{
+padding:45px 32px;
+}
+
+.special-orders .about-card,
+.event-box{
+padding:34px 28px;
+}
+
+.idea-btn{
+padding:16px 22px;
+font-size:.88rem;
+}
+
+.testimonial-grid{
+grid-template-columns:1fr;
+max-width:400px;
+}
+
+.special-orders{
+background-size:min(720px,105vw) auto;
+background-position:center 6%;
+}
+
+}
+
+@media(max-width:480px){
+
+.trust-grid{
+grid-template-columns:1fr;
+gap:28px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<a href="#inicio" class="skip-link">Saltar al contenido</a>
+
+<div class="site-content">
+
+<nav class="navbar" aria-label="Navegación principal">
+<div class="nav-container">
+<a href="#inicio" class="logo">God Save The Sweet</a>
+
+<div class="nav-links">
+<a href="#about">Nosotros</a>
+<a href="#products">Productos</a>
+<button type="button" class="nav-catalog-link js-catalog-open">Menú completo</button>
+<a href="#events">Eventos</a>
+<a href="#gallery">Galería</a>
+<a href="#instagram">Instagram</a>
+<a href="#location">Ubicación</a>
+</div>
+
+<button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+<div class="mobile-menu-inner">
+<a href="#inicio">Inicio</a>
+<a href="#products">Productos</a>
+<button type="button" class="mobile-catalog-link js-catalog-open">Menú completo</button>
+<a href="#events">Eventos</a>
+<a href="#gallery">Galería</a>
+<a href="#instagram">Instagram</a>
+<a href="#location">Ubicación</a>
+<a href="#contact">Contacto</a>
+</div>
+</div>
+</nav>
+
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+
+<p class="hero-label">Pastelería Boutique • Cuajimalpa</p>
+
+<h1>God Save The Sweet</h1>
+
+<p>
+Pastelería boutique en Cuajimalpa inspirada en la elegancia europea y el sabor artesanal.
+Especialidades argentinas, postres premium, pasteles personalizados y experiencias dulces para cada ocasión.
+</p>
+
+<div class="hero-buttons">
+<a href="https://wa.me/525554527859?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido." class="btn btn-primary" rel="noopener noreferrer" target="_blank">Pedir por WhatsApp</a>
+<a href="https://instagram.com/godsavethesweet" class="btn btn-secondary" rel="noopener noreferrer" target="_blank">Ver Instagram</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="reveal">
+
+<div class="container">
+
+<h2 class="section-title">Sobre God Save The Sweet</h2>
+
+<p class="section-subtitle">
+Una propuesta de repostería artesanal que combina inspiración británica, tradición argentina y una estética elegante para crear experiencias memorables.
+</p>
+
+<div class="about-grid">
+
+<div>
+<img src="images/crown-cake.jpg" alt="Crown Cake de God Save The Sweet" class="about-image" width="600" height="450" decoding="async">
+</div>
+
+<div class="about-card">
+
+<h3 class="card-heading">Pastelería Boutique Premium</h3>
+
+<p>
+Ubicada en Plaza Vista Hermosa, God Save The Sweet se ha convertido en un destino para quienes buscan postres artesanales, sabores auténticos y una experiencia cálida y sofisticada.
+</p>
+
+<p>
+Nuestra filosofía combina ingredientes de calidad, recetas cuidadosamente elaboradas y una presentación impecable que transforma cada momento en algo especial.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="trust">
+
+<div class="container">
+
+<div class="trust-grid">
+
+<div class="trust-item">
+<span class="trust-stat">+1000</span>
+<span class="trust-label">Pedidos Entregados</span>
+</div>
+
+<div class="trust-item">
+<span class="trust-stat">+8</span>
+<span class="trust-label">Años de Tradición</span>
+</div>
+
+<div class="trust-item">
+<span class="trust-stat">4.7</span>
+<span class="trust-label">Calificación en Google</span>
+</div>
+
+<div class="trust-item">
+<span class="trust-stat trust-stat-phrase">Productos Artesanales Premium</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="products" class="reveal">
+
+<div class="container">
+
+<h2 class="section-title">Nuestros Favoritos</h2>
+
+<p class="section-subtitle">
+Los productos que nuestros clientes más disfrutan.
+</p>
+
+<div class="products-grid">
+
+<div class="product-card">
+<div class="product-image">
+<span class="product-badge">Premium</span>
+<img src="images/crown-cake.jpg" alt="Crown Cake" width="400" height="300" decoding="async" loading="lazy">
+</div>
+<div class="product-content">
+<h3>Crown Cake</h3>
+<p>Elegancia real en cada capa. Creación signature inspirada en la realeza británica.</p>
+<a href="https://wa.me/525554527859?text=Hola%2C%20me%20interesa%20pedir%20un%20Crown%20Cake.%20%C2%BFMe%20podr%C3%ADan%20compartir%20informaci%C3%B3n%3F" class="btn-whatsapp" rel="noopener noreferrer" target="_blank">Pedir por WhatsApp</a>
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-image">
+<span class="product-badge">Premium</span>
+<img src="images/philips-lemon-pie.jpg" alt="Philips Lemon Pie" width="400" height="300" decoding="async" loading="lazy">
+</div>
+<div class="product-content">
+<h3>Philips Lemon Pie</h3>
+<p>Equilibrio perfecto entre acidez cítrica y dulzura artesanal en una masa fina y crujiente.</p>
+<a href="https://wa.me/525554527859?text=Hola%2C%20me%20interesa%20pedir%20un%20Philips%20Lemon%20Pie.%20%C2%BFMe%20podr%C3%ADan%20compartir%20informaci%C3%B3n%3F" class="btn-whatsapp" rel="noopener noreferrer" target="_blank">Pedir por WhatsApp</a>
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-image">
+<span class="product-badge">Premium</span>
+<img src="images/tarta-de-moras.jpg" alt="Tarta de Moras" width="400" height="300" decoding="async" loading="lazy">
+</div>
+<div class="product-content">
+<h3>Tarta de Moras</h3>
+<p>Moras frescas sobre crema suave, con una presentación refinada y sabor profundo.</p>
+<a href="https://wa.me/525554527859?text=Hola%2C%20me%20interesa%20pedir%20una%20Tarta%20de%20Moras.%20%C2%BFMe%20podr%C3%ADan%20compartir%20informaci%C3%B3n%3F" class="btn-whatsapp" rel="noopener noreferrer" target="_blank">Pedir por WhatsApp</a>
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-image">
+<span class="product-badge">Premium</span>
+<img src="images/brownies.jpg" alt="Brownies de Chocolate" width="400" height="300" decoding="async" loading="lazy">
+</div>
+<div class="product-content">
+<h3>Brownies de Chocolate</h3>
+<p>Intensos, húmedos y elaborados con chocolate premium de la más alta calidad.</p>
+<a href="https://wa.me/525554527859?text=Hola%2C%20me%20interesa%20pedir%20Brownies%20de%20Chocolate.%20%C2%BFMe%20podr%C3%ADan%20compartir%20informaci%C3%B3n%3F" class="btn-whatsapp" rel="noopener noreferrer" target="_blank">Pedir por WhatsApp</a>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="special-orders">
+
+<div class="container">
+
+<h2 class="section-title">Pasteles y Pedidos Especiales</h2>
+
+<p class="section-subtitle">
+Diseñamos postres para cumpleaños, celebraciones familiares, aniversarios y eventos corporativos.
+</p>
+
+<div class="products-grid">
+
+<div class="about-card">
+<h3>Prince of Wales Pie</h3>
+<p>Uno de nuestros clásicos más reconocidos.</p>
+</div>
+
+<div class="about-card">
+<h3>Crown Cake</h3>
+<p>Elegancia y sabor en una sola creación.</p>
+</div>
+
+<div class="about-card">
+<h3>William's Chocolate Pie</h3>
+<p>Chocolate premium para los amantes de los sabores intensos.</p>
+</div>
+
+<div class="about-card">
+<h3>Meghan's Brave Pie</h3>
+<p>Una propuesta sofisticada y memorable.</p>
+</div>
+
+</div>
+
+<div class="special-orders-cta">
+<button type="button" class="btn btn-secondary js-quote-open">Cotizar pastel personalizado</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="events" class="events">
+
+<div class="container">
+
+<h2 class="section-title">Eventos, Regalos y Catering</h2>
+
+<p class="section-subtitle">
+Creamos experiencias dulces para ocasiones especiales.
+</p>
+
+<div class="events-grid">
+
+<div class="event-box">
+<h3>Mesas de Postres</h3>
+<p>Bodas, cumpleaños, aniversarios y eventos sociales.</p>
+</div>
+
+<div class="event-box">
+<h3>Eventos Corporativos</h3>
+<p>Opciones elegantes para oficinas, reuniones y lanzamientos.</p>
+</div>
+
+<div class="event-box">
+<h3>Regalos Gourmet</h3>
+<p>Detalles premium para sorprender a clientes, amigos y familia.</p>
+</div>
+
+</div>
+
+<div class="events-cta">
+<button type="button" class="btn btn-primary js-quote-open" data-quote-product="dessert_table">Pedir cotización</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery" class="reveal">
+
+<div class="container">
+
+<h2 class="section-title">Galería</h2>
+
+<p class="section-subtitle">
+Una muestra de nuestras creaciones.
+</p>
+
+<div class="gallery">
+
+<figure class="gallery-item">
+<div class="gallery-image">
+<img src="images/gallery1.jpg" alt="Merengues con Dulce de Leche" width="400" height="300" decoding="async" loading="lazy">
+</div>
+<figcaption class="gallery-caption">Merengues con Dulce de Leche</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<div class="gallery-image">
+<img src="images/gallery2.jpg" alt="Cuadritos de Coco" width="400" height="300" decoding="async" loading="lazy">
+</div>
+<figcaption class="gallery-caption">Cuadritos de Coco</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<div class="gallery-image">
+<img src="images/gallery3.jpg" alt="Biscotti Artesanales" width="400" height="300" decoding="async" loading="lazy">
+</div>
+<figcaption class="gallery-caption">Biscotti Artesanales</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<div class="gallery-image">
+<img src="images/gallery4.jpg" alt="Mousse de Chocolate Blanco" width="400" height="300" decoding="async" loading="lazy">
+</div>
+<figcaption class="gallery-caption">Mousse de Chocolate Blanco</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<div class="gallery-image">
+<img src="images/gallery5.jpg" alt="Pastel de Fresa" width="400" height="300" decoding="async" loading="lazy">
+</div>
+<figcaption class="gallery-caption">Pastel de Fresa</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<div class="gallery-image">
+<img src="images/gallery6.jpg" alt="Alfajores Argentinos" width="400" height="300" decoding="async" loading="lazy">
+</div>
+<figcaption class="gallery-caption">Alfajores Argentinos</figcaption>
+</figure>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="testimonials reveal">
+
+<div class="container">
+
+<h2 class="section-title">Lo Que Dicen Nuestros Clientes</h2>
+
+<a href="https://www.google.com/maps/search/?api=1&query=God+Save+The+Sweet,+Plaza+Vista+Hermosa,+Av.+Noche+de+Paz+14+Local+14,+Granjas+Navidad,+Cuajimalpa+de+Morelos,+Ciudad+de+M%C3%A9xico,+M%C3%A9xico" class="google-trust" rel="noopener noreferrer" target="_blank" aria-label="Ver reseñas de God Save The Sweet en Google">
+<p class="google-trust-score">4.7 <span>/ 5</span></p>
+<div class="google-trust-stars" aria-hidden="true">★★★★<span class="star-dim">★</span></div>
+<p class="google-trust-label">Verificado en Google</p>
+</a>
+
+<div class="testimonial-grid">
+
+<div class="testimonial">
+<div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+<p class="testimonial-quote">
+“Los mejores brownies ever. Los biscottis de almendra son mi perdición y los pasteles están de locura. Amo God Save The Sweet.”
+</p>
+<p class="testimonial-name">Odette Duclaud Castro</p>
+</div>
+
+<div class="testimonial">
+<div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+<p class="testimonial-quote">
+“Los mejores pasteles. He probado la mayoría y todos son espectaculares. 1000000% recomendado.”
+</p>
+<p class="testimonial-name">María José Camara Ferraez</p>
+</div>
+
+<div class="testimonial">
+<div class="testimonial-stars" aria-label="5 estrellas">★★★★★</div>
+<p class="testimonial-quote">
+“No hay comparación. Es de lo mejor que he probado, y mis invitados coincidieron.”
+</p>
+<p class="testimonial-name">Jane Chertorivsky</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="idea-section" id="idea">
+
+<div class="container">
+
+<h2 class="section-title">¿Tienes una idea en mente?</h2>
+
+<p class="section-subtitle">Cuéntanos tu idea y te ayudamos a crear algo especial. Recibe una cotización personalizada para tu evento.</p>
+
+<div class="idea-grid">
+
+<button type="button" class="idea-btn js-quote-open" data-quote-product="custom_cake">🎂 Quiero un pastel personalizado</button>
+
+<button type="button" class="idea-btn js-quote-open">🎂 Cotizar mi pastel</button>
+
+<button type="button" class="idea-btn js-quote-open" data-quote-product="dessert_table">🍰 Quiero una mesa de postres</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="instagram" class="instagram">
+
+<div class="container">
+
+<h2 class="section-title">Síguenos en Instagram</h2>
+
+<div class="instagram-box">
+
+<h3 class="instagram-handle">
+@godsavethesweet
+</h3>
+
+<p class="instagram-text">
+Descubre nuestras novedades, lanzamientos, productos de temporada y creaciones especiales.
+</p>
+
+<a href="https://instagram.com/godsavethesweet" class="btn btn-secondary" rel="noopener noreferrer" target="_blank">
+Ver Instagram
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<div class="container">
+
+<h2>¿Listo para ordenar?</h2>
+
+<p class="cta-text">
+Haz tu pedido, solicita una cotización para tu evento o pregunta por nuestros productos especiales.
+</p>
+
+<div class="quote-cta-wrap">
+<button type="button" class="btn btn-secondary js-quote-open">Cotizar pastel personalizado</button>
+<a href="https://wa.me/525554527859?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido." class="btn btn-primary" rel="noopener noreferrer" target="_blank">
+Enviar WhatsApp
+</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="location">
+
+<div class="container">
+
+<h2 class="section-title">Ubicación y Horarios</h2>
+
+<div class="location-grid">
+
+<div class="location-card">
+
+<h3>Visítanos</h3>
+
+<p>
+<strong>God Save The Sweet</strong><br>
+Plaza Vista Hermosa<br>
+Av. Noche de Paz 14 Local 14<br>
+Granjas Navidad<br>
+Cuajimalpa de Morelos<br>
+Ciudad de México
+</p>
+
+</div>
+
+<div class="location-card">
+
+<h3>Horarios</h3>
+
+<p>
+Lunes a Viernes: 10:00 AM – 7:00 PM<br>
+Sábado: 9:00 AM – 6:00 PM<br>
+Domingo: 10:00 AM – 2:00 PM
+</p>
+
+</div>
+
+</div>
+
+<div class="location-map">
+<iframe
+src="https://maps.google.com/maps?q=God+Save+The+Sweet,+Plaza+Vista+Hermosa,+Av.+Noche+de+Paz+14+Local+14,+Granjas+Navidad,+Cuajimalpa+de+Morelos,+Ciudad+de+M%C3%A9xico,+M%C3%A9xico&hl=es&z=17&output=embed"
+title="Mapa de God Save The Sweet — Plaza Vista Hermosa, Av. Noche de Paz 14 Local 14, Cuajimalpa"
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade"
+allowfullscreen>
+</iframe>
+</div>
+
+<div class="location-actions">
+<a href="https://www.google.com/maps/search/?api=1&query=God+Save+The+Sweet,+Plaza+Vista+Hermosa,+Av.+Noche+de+Paz+14+Local+14,+Granjas+Navidad,+Cuajimalpa+de+Morelos,+Ciudad+de+M%C3%A9xico,+M%C3%A9xico" class="btn btn-secondary" rel="noopener noreferrer" target="_blank">Abrir en Google Maps</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<h2 class="section-title">Contacto</h2>
+
+<p>
+Teléfono: <a href="tel:+525554527859">55 5452 7859</a>
+</p>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+<div class="container">
+
+<div class="footer-inner">
+
+<div class="footer-brand">
+<h3>God Save The Sweet</h3>
+<p>Cuajimalpa, Ciudad de México</p>
+</div>
+
+<div class="footer-links">
+<a href="https://wa.me/525554527859" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+<a href="https://instagram.com/godsavethesweet" rel="noopener noreferrer" target="_blank">Instagram</a>
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 God Save The Sweet</p>
+</div>
+
+</div>
+
+</div>
+
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/525554527859" aria-label="Contactar por WhatsApp" rel="noopener noreferrer" target="_blank">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+</div>
+
+<div id="gst-admin-dashboard" aria-label="Panel de leads">
+<div class="container">
+<a href="#" class="btn btn-secondary admin-back" id="admin-back-link">← Volver al sitio</a>
+<div class="admin-header">
+<h1>Leads — God Save The Sweet</h1>
+<p>Panel interno de cotizaciones (localStorage)</p>
+</div>
+<div class="admin-stats">
+<div class="admin-stat-card"><strong id="admin-total-leads">0</strong><span>Total leads</span></div>
+<div class="admin-stat-card"><strong id="admin-new-leads">0</strong><span>Nuevos</span></div>
+</div>
+<div id="admin-leads-grid" class="admin-leads-grid"></div>
+</div>
+</div>
+
+<div id="catalog-modal" class="catalog-modal" role="dialog" aria-modal="true" aria-labelledby="catalog-modal-title" hidden>
+<div class="catalog-modal-overlay" aria-hidden="true"></div>
+<div class="catalog-modal-panel">
+<button type="button" class="catalog-modal-close" aria-label="Cerrar menú completo">&times;</button>
+<div class="catalog-scroll">
+<header class="catalog-header">
+<h2 id="catalog-modal-title" class="catalog-title">Menú completo</h2>
+<p class="catalog-subtitle">Descubre nuestra selección de pasteles, postres y especialidades artesanales.</p>
+<p class="catalog-disclaimer">Precios y disponibilidad sujetos a confirmación.</p>
+</header>
+<div class="catalog-toolbar">
+<div class="catalog-search-wrap">
+<label for="catalog-search" class="sr-only">Buscar producto</label>
+<input type="search" id="catalog-search" class="catalog-search" placeholder="Buscar un producto…" autocomplete="off">
+</div>
+<div id="catalog-filters" class="catalog-filters" role="group" aria-label="Filtrar por categoría"></div>
+</div>
+<div class="catalog-body">
+<div id="catalog-grid" class="catalog-grid" aria-live="polite"></div>
+</div>
+<footer class="catalog-footer">
+<h2>¿No encuentras lo que buscas?</h2>
+<p>Escríbenos por WhatsApp y con gusto te ayudamos a encontrar el postre ideal o a cotizar una creación personalizada.</p>
+<div class="catalog-footer-actions">
+<a href="https://wa.me/525554527859" class="btn btn-primary" rel="noopener noreferrer" target="_blank">Enviar WhatsApp</a>
+<button type="button" id="catalog-quote-btn" class="btn btn-secondary">Cotizar pastel personalizado</button>
+</div>
+<button type="button" class="catalog-back-btn">Cerrar menú</button>
+</footer>
+</div>
+</div>
+</div>
+
+<div id="quote-modal" class="quote-modal" role="dialog" aria-modal="true" aria-labelledby="quote-modal-title" hidden>
+<div class="quote-modal-overlay" aria-hidden="true"></div>
+<div class="quote-modal-card">
+<button type="button" class="quote-modal-close" aria-label="Cerrar cotizador">&times;</button>
+
+<div id="quote-modal-header" class="quote-modal-header">
+<h2 id="quote-modal-title" class="quote-modal-title">Cotizar Pastel Personalizado</h2>
+<p class="quote-modal-intro">Recibe una cotización personalizada para tu evento.</p>
+<nav class="quote-stepper" aria-label="Progreso de cotización">
+<div class="quote-stepper-track">
+<div id="quote-stepper-fill" class="quote-stepper-fill"></div>
+<div class="quote-stepper-item is-current" data-step="1" aria-current="step"><span class="quote-stepper-dot"><span class="quote-stepper-dot-inner"></span></span><span class="quote-stepper-label">Cliente</span></div>
+<div class="quote-stepper-item" data-step="2"><span class="quote-stepper-dot"><span class="quote-stepper-dot-inner"></span></span><span class="quote-stepper-label">Evento</span></div>
+<div class="quote-stepper-item" data-step="3"><span class="quote-stepper-dot"><span class="quote-stepper-dot-inner"></span></span><span class="quote-stepper-label">Pastel</span></div>
+<div class="quote-stepper-item" data-step="4"><span class="quote-stepper-dot"><span class="quote-stepper-dot-inner"></span></span><span class="quote-stepper-label">Diseño</span></div>
+<div class="quote-stepper-item" data-step="5"><span class="quote-stepper-dot"><span class="quote-stepper-dot-inner"></span></span><span class="quote-stepper-label">Resumen</span></div>
+</div>
+</nav>
+</div>
+
+<div class="quote-modal-body">
+<form id="quote-form" novalidate>
+
+<!-- Step 1: Customer -->
+<div class="quote-step is-active" data-step="1">
+<h3 class="quote-step-title">Información de contacto</h3>
+<p class="quote-step-hint">Cuéntanos cómo contactarte para tu cotización.</p>
+<div class="quote-step-content">
+<div class="gst-input">
+<input type="text" id="quote-name" name="name" autocomplete="name" placeholder=" " required>
+<label for="quote-name">Nombre completo *</label>
+</div>
+<div class="quote-field-error" id="quote-name-error" role="alert"></div>
+<div class="gst-input">
+<input type="tel" id="quote-phone" name="phone" autocomplete="tel" placeholder=" " required>
+<label for="quote-phone">WhatsApp *</label>
+</div>
+<div class="quote-field-error" id="quote-phone-error" role="alert"></div>
+<div class="gst-input">
+<input type="email" id="quote-email" name="email" autocomplete="email" placeholder=" ">
+<label for="quote-email">Email (opcional)</label>
+</div>
+<div class="quote-field-error" id="quote-email-error" role="alert"></div>
+</div>
+</div>
+
+<!-- Step 2: Event -->
+<div class="quote-step" data-step="2">
+<h3 class="quote-step-title">Detalles del evento</h3>
+<p class="quote-step-hint">Entre más detalles, más precisa será tu cotización.</p>
+<div class="quote-step-content">
+<span class="quote-option-label">Tipo de evento *</span>
+<input type="hidden" id="quote-event-type" value="">
+<div class="quote-option-grid quote-option-grid--3" data-card-group data-field="quote-event-type" data-error="quote-event-type-error" role="group">
+<button type="button" class="quote-option-card" data-value="birthday" aria-pressed="false"><span class="quote-option-icon">🎂</span><span class="quote-option-text">Cumpleaños</span></button>
+<button type="button" class="quote-option-card" data-value="wedding" aria-pressed="false"><span class="quote-option-icon">💍</span><span class="quote-option-text">Boda</span></button>
+<button type="button" class="quote-option-card" data-value="corporate" aria-pressed="false"><span class="quote-option-icon">🏢</span><span class="quote-option-text">Corporativo</span></button>
+<button type="button" class="quote-option-card" data-value="baby_shower" aria-pressed="false"><span class="quote-option-icon">👶</span><span class="quote-option-text">Baby shower</span></button>
+<button type="button" class="quote-option-card" data-value="bar_mitzvah" aria-pressed="false"><span class="quote-option-icon">✡️</span><span class="quote-option-text">Bar/Bat Mitzvah</span></button>
+<button type="button" class="quote-option-card" data-value="other_event" aria-pressed="false"><span class="quote-option-icon">✨</span><span class="quote-option-text">Otro</span></button>
+</div>
+<div class="quote-field-error" id="quote-event-type-error" role="alert"></div>
+<div class="gst-input-row">
+<div class="gst-input">
+<input type="date" id="quote-event-date" name="eventDate" placeholder=" " required>
+<label for="quote-event-date">Fecha *</label>
+</div>
+<div class="gst-input">
+<input type="number" id="quote-guests" name="guestCount" min="1" placeholder=" " required>
+<label for="quote-guests">Invitados *</label>
+</div>
+</div>
+<div class="quote-field-error" id="quote-event-date-error" role="alert"></div>
+<div class="quote-field-error" id="quote-guests-error" role="alert"></div>
+<span class="quote-option-label">Entrega o recolección *</span>
+<input type="hidden" id="quote-delivery" value="">
+<div class="quote-delivery-cards" data-card-group data-field="quote-delivery" data-error="quote-delivery-error" role="group">
+<button type="button" class="quote-option-card quote-delivery-card" data-value="delivery" aria-pressed="false"><span class="quote-option-icon">🚚</span><span class="quote-option-text">Entrega</span></button>
+<button type="button" class="quote-option-card quote-delivery-card" data-value="pickup" aria-pressed="false"><span class="quote-option-icon">🏪</span><span class="quote-option-text">Recolección</span></button>
+</div>
+<div class="quote-field-error" id="quote-delivery-error" role="alert"></div>
+</div>
+</div>
+
+<!-- Step 3: Product -->
+<div class="quote-step" data-step="3">
+<h3 class="quote-step-title">¿Qué deseas ordenar?</h3>
+<p class="quote-step-hint">Selecciona el producto principal de tu pedido.</p>
+<div class="quote-step-content">
+<input type="hidden" id="quote-product-type" value="">
+<div class="quote-option-grid quote-option-grid--5" data-card-group data-field="quote-product-type" data-error="quote-product-type-error" role="group">
+<button type="button" class="quote-option-card" data-value="custom_cake" aria-pressed="false"><span class="quote-option-icon">🎂</span><span class="quote-option-text">Pastel</span></button>
+<button type="button" class="quote-option-card" data-value="dessert_table" aria-pressed="false"><span class="quote-option-icon">🍰</span><span class="quote-option-text">Mesa postres</span></button>
+<button type="button" class="quote-option-card" data-value="brownies" aria-pressed="false"><span class="quote-option-icon">🍫</span><span class="quote-option-text">Brownies</span></button>
+<button type="button" class="quote-option-card" data-value="cookies" aria-pressed="false"><span class="quote-option-icon">🍪</span><span class="quote-option-text">Galletas</span></button>
+<button type="button" class="quote-option-card" data-value="other_product" aria-pressed="false"><span class="quote-option-icon">✨</span><span class="quote-option-text">Otro</span></button>
+</div>
+<div class="quote-field-error" id="quote-product-type-error" role="alert"></div>
+</div>
+</div>
+
+<!-- Step 4: Design -->
+<div class="quote-step" data-step="4">
+<h3 class="quote-step-title">Diseño y preferencias</h3>
+<p class="quote-step-hint">Comparte sabores, estilo y referencias visuales.</p>
+<div class="quote-step-content">
+<div class="gst-input">
+<input type="text" id="quote-flavor" name="flavor" placeholder=" ">
+<label for="quote-flavor">Sabores preferidos</label>
+</div>
+<span class="quote-option-label">Presupuesto estimado</span>
+<input type="hidden" id="quote-budget" value="">
+<div class="quote-option-grid quote-option-grid--2" data-card-group data-field="quote-budget" data-error="quote-budget-error" role="group">
+<button type="button" class="quote-option-card" data-value="under_2000" aria-pressed="false"><span class="quote-option-icon">💵</span><span class="quote-option-text">&lt; $2,000</span></button>
+<button type="button" class="quote-option-card" data-value="2000_5000" aria-pressed="false"><span class="quote-option-icon">💰</span><span class="quote-option-text">$2–5 mil</span></button>
+<button type="button" class="quote-option-card" data-value="5000_10000" aria-pressed="false"><span class="quote-option-icon">💎</span><span class="quote-option-text">$5–10 mil</span></button>
+<button type="button" class="quote-option-card" data-value="over_10000" aria-pressed="false"><span class="quote-option-icon">👑</span><span class="quote-option-text">$10,000+</span></button>
+</div>
+<div class="quote-field-error" id="quote-budget-error" role="alert"></div>
+<div class="gst-input">
+<textarea id="quote-design-notes" name="designNotes" placeholder=" " rows="2"></textarea>
+<label for="quote-design-notes">Estilo y diseño</label>
+</div>
+<span class="quote-option-label">Imagen de referencia</span>
+<div class="quote-upload">
+<input type="file" class="quote-upload-input" id="quote-inspiration" accept="image/*" tabindex="-1">
+<div class="quote-upload-zone" id="quote-upload-zone" role="button" tabindex="0" aria-label="Subir imagen de referencia">
+<div class="quote-upload-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+<span class="quote-upload-text">Arrastra o haz clic para subir</span>
+<span class="quote-upload-hint">JPG, PNG · Máx. 5 MB</span>
+</div>
+<div class="quote-upload-preview" id="quote-upload-preview">
+<img id="quote-upload-preview-img" alt="Vista previa">
+<div class="quote-upload-preview-info"><span class="quote-upload-preview-name" id="quote-upload-preview-name"></span></div>
+<button type="button" class="quote-upload-remove" id="quote-upload-remove" aria-label="Eliminar imagen">&times;</button>
+</div>
+</div>
+<div class="gst-input">
+<textarea id="quote-additional-notes" name="additionalNotes" placeholder=" " rows="2"></textarea>
+<label for="quote-additional-notes">Notas adicionales</label>
+</div>
+</div>
+</div>
+
+<!-- Step 5: Summary -->
+<div class="quote-step" data-step="5">
+<h3 class="quote-step-title">Resumen</h3>
+<p class="quote-step-hint">Revisa tu solicitud antes de generar la cotización.</p>
+<div class="quote-step-content">
+<div id="quote-summary" class="quote-summary-grid" aria-live="polite"></div>
+</div>
+</div>
+
+</form>
+
+<div id="quote-confirm" class="quote-confirm" hidden>
+<div class="quote-confirm-check" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+<h3>¡Solicitud enviada!</h3>
+<p class="quote-confirm-sub">Estamos preparando tu cotización personalizada.</p>
+<div class="quote-confirm-loader" id="quote-confirm-loader"><span></span><span></span><span></span></div>
+<p class="quote-confirm-status" id="quote-confirm-status"></p>
+<p class="quote-confirm-countdown" id="quote-confirm-countdown" hidden></p>
+<button type="button" id="quote-confirm-close" class="quote-btn quote-btn-outline" style="margin-top:16px;flex:none;width:auto;padding:0 28px">Cerrar</button>
+</div>
+</div>
+
+<div id="quote-modal-footer" class="quote-modal-footer">
+<div class="quote-actions">
+<button type="button" id="quote-back" class="quote-btn quote-btn-outline">Atrás</button>
+<button type="button" id="quote-next" class="quote-btn quote-btn-primary">Continuar</button>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- AI Chat Assistant -->
+<button type="button" id="gst-chat-launcher" class="gst-chat-launcher" aria-label="Abrir asistente virtual" aria-expanded="false" aria-controls="gst-chat-window">
+<span class="gst-chat-badge" aria-hidden="true"></span>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+</button>
+
+<div id="gst-chat-window" class="gst-chat-window" role="dialog" aria-label="Asistente virtual God Save The Sweet" aria-hidden="true">
+<div class="gst-chat-header">
+<div class="gst-chat-avatar" aria-hidden="true">🎂</div>
+<div class="gst-chat-header-text">
+<h3>God Save The Sweet AI</h3>
+<div class="gst-chat-status"><span class="gst-chat-status-dot"></span> En línea</div>
+</div>
+<button type="button" id="gst-chat-close" class="gst-chat-close" aria-label="Cerrar chat">&times;</button>
+</div>
+<div id="gst-chat-messages" class="gst-chat-messages" aria-live="polite"></div>
+<div class="gst-chat-chips">
+<button type="button" class="gst-chat-chip" data-action="productos">Ver Productos</button>
+<button type="button" class="gst-chat-chip" data-action="cotizar">Cotizar</button>
+<button type="button" class="gst-chat-chip" data-action="ubicacion">Ubicación</button>
+<button type="button" class="gst-chat-chip" data-action="whatsapp">WhatsApp</button>
+<button type="button" class="gst-chat-chip" data-action="horarios">Horarios</button>
+</div>
+<div class="gst-chat-input-area">
+<label for="gst-chat-input" class="sr-only">Escribe tu mensaje</label>
+<input type="text" id="gst-chat-input" class="gst-chat-input" placeholder="Escribe tu mensaje…" autocomplete="off">
+<button type="button" id="gst-chat-send" class="gst-chat-send" aria-label="Enviar mensaje">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+</button>
+</div>
+</div>
+
+<script src="quote-generator.js"></script>
+<script src="product-catalog.js"></script>
+<script src="chat-assistant.js"></script>
+<script>
+(function(){
+var toggle=document.querySelector('.nav-toggle');
+var menu=document.getElementById('mobile-menu');
+var links=menu.querySelectorAll('a');
+
+function closeMenu(){
+toggle.setAttribute('aria-expanded','false');
+toggle.setAttribute('aria-label','Abrir menú');
+menu.classList.remove('is-open');
+menu.setAttribute('aria-hidden','true');
+document.body.classList.remove('menu-open');
+}
+
+function openMenu(){
+toggle.setAttribute('aria-expanded','true');
+toggle.setAttribute('aria-label','Cerrar menú');
+menu.classList.add('is-open');
+menu.setAttribute('aria-hidden','false');
+document.body.classList.add('menu-open');
+}
+
+toggle.addEventListener('click',function(){
+if(menu.classList.contains('is-open')){closeMenu();}
+else{openMenu();}
+});
+
+links.forEach(function(link){
+link.addEventListener('click',closeMenu);
+});
+
+document.addEventListener('keydown',function(e){
+if(e.key==='Escape'&&menu.classList.contains('is-open')){closeMenu();}
+});
+
+if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+var reveals=document.querySelectorAll('.reveal');
+var observer=new IntersectionObserver(function(entries){
+entries.forEach(function(entry){
+if(entry.isIntersecting){
+entry.target.classList.add('is-visible');
+observer.unobserve(entry.target);
+}
+});
+},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+reveals.forEach(function(el){observer.observe(el);});
+}else{
+document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('is-visible');});
+}
+})();
+</script>
+
+</body>
+</html>
